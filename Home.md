@@ -2,7 +2,7 @@
 
 **Always be in your branch unless you are pushing to production!**
 
-### Development Git Flow
+## Development Git Flow
 `git checkout my_branch` (most likely jae or con for now)
 
 **Develop**
@@ -18,7 +18,7 @@
 `git push origin my_branch:dev` --if you are ready, push your changes to dev
 
 
-### Production Git Flow
+## Production Git Flow
 
 **Make sure dev is up to date and fully functioning**
 
