@@ -1,3 +1,7 @@
+# Style Guide
+
+[ReactJS Styleguide](https://github.com/airbnb/javascript)
+
 # Git Flow
 
 **Always be in your branch unless you are pushing to production!**
