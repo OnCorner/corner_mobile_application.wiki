@@ -47,3 +47,9 @@
 `git push origin master`
 
 `git push heroku master`
+
+# Running React Native in iOS
+
+`npm install`
+
+`react-native run-ios`
